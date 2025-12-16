@@ -87,20 +87,17 @@ Prepared feature matrix and target variable
 
 **5. Model Development**
 
-Trained machine learning models such as:
+Build a time-series forecasting model using fbprophet:
 
-Linear Regression
+Rename the datatime column to ds and the target column to y
 
-Random Forest Regressor
+Train the model on ds and y
 
-Other baseline regression models
-
-Tuned hyperparameters where required
+Predict furture air quality levels
 
 
 
-
-📈 Dashboard / Visualization
+## 📈 Dashboard / Visualization
 
 Visualized pollutant trends and distributions
 
@@ -110,7 +107,7 @@ Model prediction vs actual value plots
 
 Final insights summarized visually for stakeholders
 
-🏆 Results
+## 🏆 Results
 
 Successfully built a machine learning model to predict air quality levels
 
@@ -138,7 +135,7 @@ Key conclusions
 
 ## ▶️ How to Run the Project
 
-Clone the Repository
+**Clone the Repository**
 
 git clone <repository-url>
 cd air-quality-prediction
@@ -149,7 +146,7 @@ Install Required Libraries
 pip install -r requirements.txt
 
 
-Run the Notebook
+**Run the Notebook**
 
 Open Jupyter Notebook
 
